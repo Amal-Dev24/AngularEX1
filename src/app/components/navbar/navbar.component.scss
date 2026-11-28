@@ -1,0 +1,24 @@
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid #FFF;
+
+    .navbar-brand {
+        img {
+            width: 30%;
+        }
+
+    }
+
+    .navbar-nav li a {
+        color: #FFF;
+        font-size: 20px;
+
+        &:hover {
+            color: #73281A;
+            transition-duration: 0.5s;
+        }
+    }
+}

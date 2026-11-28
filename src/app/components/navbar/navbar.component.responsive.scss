@@ -1,0 +1,76 @@
+@media (max-width: 1300px) {
+    nav {
+        .navbar-brand {
+            width: 30%;
+
+            img {
+
+                width: 100%;
+            }
+        }
+
+        .navbar-collapse {
+            background-color: #73281A;
+
+            ul {
+
+                li {
+                    margin: auto;
+
+                    a:hover {
+                        color: #3E3E3E;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {}
+
+@media (min-width: 577px) and (max-width: 1300px) {}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    nav {
+        .navbar-brand {
+            width: 15%;
+
+            img {
+
+                width: 100%;
+            }
+        }
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    nav {
+        .navbar-collapse {
+            background-color: transparent;
+
+            ul {
+
+                li {
+                    margin-left: auto;
+
+                    a:hover {
+                        color: #73281A;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+    nav {
+        .navbar-brand {
+            width: 10%;
+
+            img {
+
+                width: 100%;
+            }
+        }
+    }
+}

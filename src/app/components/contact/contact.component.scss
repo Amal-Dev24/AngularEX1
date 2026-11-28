@@ -1,0 +1,40 @@
+section {
+
+    background-color: #73281A;
+
+    .box {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        form {
+            width: 40%;
+
+            lable {
+                display: block;
+                margin-bottom: 5px;
+            }
+
+            input,
+            textarea {
+                width: 100%;
+                display: block;
+                border-radius: 5px;
+                margin-bottom: 20px;
+                border: none;
+                padding: 5px;
+            }
+
+            textarea {
+                height: 150px;
+                resize: none;
+            }
+
+            button {
+                border: 1px solid #FFF;
+                color: #FFF;
+            }
+        }
+    }
+}

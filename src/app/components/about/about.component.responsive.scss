@@ -1,0 +1,75 @@
+@media (max-width: 1300px) {
+    #About {
+        .part1 {
+            h2 {
+                font-size: 35px;
+            }
+
+            h6 {
+                font-size: 16px;
+            }
+
+            p {
+                font-size: 10px;
+            }
+        }
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    #About {
+        .part1 {
+            h2 {
+                font-size: 45px;
+            }
+
+            h6 {
+                font-size: 16px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    #About {
+        .part1 {
+            h2 {
+                font-size: 45px;
+            }
+
+            h6 {
+                font-size: 17px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    #About {
+        .part1 {
+            h2 {
+                font-size: 45px;
+            }
+
+            h6 {
+                font-size: 15px;
+            }
+
+            p {
+                font-size: 13px;
+            }
+        }
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}

@@ -1,0 +1,37 @@
+section {
+    background-color: #73281A;
+
+    .part1 {
+
+        h6 {
+            font-size: 14px;
+
+        }
+
+        p {
+            font-size: 14px;
+            letter-spacing: 4px;
+            line-height: 30px;
+
+            span {
+                background-color: #FF894F;
+                color: #000;
+                padding-inline: 5px;
+                padding-block: 5px;
+                border-radius: 5px;
+            }
+        }
+    }
+
+    .part2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .item {
+            width: 95%;
+            overflow: hidden;
+            border-radius: 5px;
+        }
+    }
+}
